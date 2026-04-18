@@ -27,7 +27,7 @@ You've covered everything from why to switch to intermediate daily-use patterns.
 
 Mitchell writes about Ghostty's design decisions and roadmap. These are worth reading if you want to understand the *why* behind the choices:
 
-- [Ghostty 👻](https://mitchellh.com/ghostty) — the original announcement post, covering the motivation and design philosophy
+- [Ghostty](https://mitchellh.com/ghostty) — the original announcement post, covering the motivation and design philosophy
 - [Libghostty Is Coming](https://mitchellh.com/writing/libghostty-is-coming) — the architectural evolution toward a shared terminal core
 
 ---
@@ -96,7 +96,7 @@ That's the guide. You now know more about terminal emulators than most developer
 
 *Sources used in this guide:*
 - [Ghostty official documentation](https://ghostty.org/docs)
-- [Mitchell Hashimoto — Ghostty 👻](https://mitchellh.com/ghostty)
+- [Mitchell Hashimoto — Ghostty](https://mitchellh.com/ghostty)
 - [Mitchell Hashimoto — Libghostty Is Coming](https://mitchellh.com/writing/libghostty-is-coming)
 - [Ghostty vs iTerm2 — Soloterm 2026](https://soloterm.com/ghostty-vs-iterm)
 - [Best Terminal Emulators 2026 — DevToolReviews](https://www.devtoolreviews.com/reviews/best-terminal-emulators-2026)

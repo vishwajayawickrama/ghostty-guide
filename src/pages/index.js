@@ -4,25 +4,25 @@ import Layout from "@theme/Layout";
 
 const features = [
   {
-    icon: "⚡",
+    icon: "01",
     title: "Why upgrade your terminal?",
     body: "Understand exactly where macOS Terminal.app falls short — and when a GPU-accelerated terminal changes everything.",
     href: "/docs/why-not-default-terminal",
   },
   {
-    icon: "🔬",
+    icon: "02",
     title: "Ghostty vs iTerm2 — deep dive",
     body: "Rendering pipelines, architecture, latency benchmarks, and a 30-second decision rubric. Pick the right tool with confidence.",
     href: "/docs/ghostty-vs-iterm2/",
   },
   {
-    icon: "🚀",
+    icon: "03",
     title: "Get started in minutes",
     body: "Install, configure, theme, and master keybindings. Includes shell integration, Kitty graphics, and intermediate tips.",
     href: "/docs/getting-started/",
   },
   {
-    icon: "🛠",
+    icon: "04",
     title: "Troubleshoot common issues",
     body: "Option-as-Meta, Nerd Font rendering, SSH TERM compatibility, and config hot-reload — all solved.",
     href: "/docs/troubleshooting",
@@ -50,7 +50,7 @@ export default function Home() {
     >
       <header className="hero--ghostty">
         <div>
-          <h1 className="hero__title">👻 Ghostty Guide</h1>
+          <h1 className="hero__title">Ghostty Guide</h1>
           <p className="hero__subtitle">
             From macOS default Terminal to the fastest, most native terminal on
             the planet — a practical guide for developers.
