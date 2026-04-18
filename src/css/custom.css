@@ -1,0 +1,291 @@
+/* Warm Ember theme — designed for long, comfortable reading sessions */
+
+/* ─── Google Fonts ─────────────────────────────────────────────────────────── */
+body,
+button,
+input,
+select,
+textarea {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: "JetBrains Mono", "Fira Code", "Cascadia Code", monospace;
+}
+
+/* ─── Light mode: cream + terracotta ───────────────────────────────────────── */
+:root {
+  --ifm-color-primary: #c65a3b;
+  --ifm-color-primary-dark: #b34e31;
+  --ifm-color-primary-darker: #a94727;
+  --ifm-color-primary-darkest: #8a3820;
+  --ifm-color-primary-light: #d46e51;
+  --ifm-color-primary-lighter: #e07856;
+  --ifm-color-primary-lightest: #e89070;
+
+  --ifm-background-color: #faf6f0;
+  --ifm-background-surface-color: #fffdf9;
+  --ifm-color-content: #2a1f1a;
+  --ifm-color-content-secondary: #6b5b4f;
+  --ifm-color-emphasis-200: #f0e8de;
+  --ifm-color-emphasis-300: #e9dfd2;
+  --ifm-color-emphasis-400: #d4c5b5;
+  --ifm-color-emphasis-600: #9e8e82;
+  --ifm-color-emphasis-700: #6b5b4f;
+  --ifm-color-emphasis-900: #2a1f1a;
+
+  --ifm-font-size-base: 17px;
+  --ifm-line-height-base: 1.75;
+  --ifm-font-weight-base: 400;
+
+  --ifm-heading-font-weight: 700;
+  --ifm-h1-font-size: 2.2rem;
+  --ifm-h2-font-size: 1.6rem;
+  --ifm-h3-font-size: 1.25rem;
+
+  --ifm-code-font-size: 14.5px;
+  --ifm-code-background: #f0e8de;
+  --ifm-code-border-radius: 5px;
+  --ifm-code-padding-horizontal: 0.35em;
+  --ifm-code-padding-vertical: 0.12em;
+
+  --ifm-pre-background: #f5ede3;
+  --ifm-pre-border-radius: 8px;
+
+  --ifm-navbar-background-color: #fffdf9;
+  --ifm-navbar-shadow: 0 1px 0 #e9dfd2;
+  --ifm-footer-background-color: #2a1f1a;
+
+  --ifm-toc-border-color: #e9dfd2;
+  --ifm-card-border-radius: 10px;
+
+  --docusaurus-highlighted-code-line-bg: rgba(198, 90, 59, 0.08);
+}
+
+/* ─── Dark mode: warm ink + amber ──────────────────────────────────────────── */
+[data-theme="dark"] {
+  --ifm-color-primary: #e9b872;
+  --ifm-color-primary-dark: #e0a85a;
+  --ifm-color-primary-darker: #d4a05a;
+  --ifm-color-primary-darkest: #b88040;
+  --ifm-color-primary-light: #f0c88c;
+  --ifm-color-primary-lighter: #f3cc8c;
+  --ifm-color-primary-lightest: #f8ddb0;
+
+  --ifm-background-color: #1a1814;
+  --ifm-background-surface-color: #23201b;
+  --ifm-color-content: #ede5d6;
+  --ifm-color-content-secondary: #9e9383;
+  --ifm-color-emphasis-200: #2c2820;
+  --ifm-color-emphasis-300: #38342a;
+  --ifm-color-emphasis-400: #4a4438;
+  --ifm-color-emphasis-600: #7a7060;
+  --ifm-color-emphasis-700: #9e9383;
+  --ifm-color-emphasis-900: #ede5d6;
+
+  --ifm-code-background: #2c2820;
+  --ifm-pre-background: #201e18;
+
+  --ifm-navbar-background-color: #1e1c17;
+  --ifm-navbar-shadow: 0 1px 0 #38342a;
+  --ifm-footer-background-color: #131210;
+
+  --ifm-toc-border-color: #38342a;
+
+  --docusaurus-highlighted-code-line-bg: rgba(233, 184, 114, 0.1);
+}
+
+/* ─── Typography polish ─────────────────────────────────────────────────────── */
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.02em;
+}
+
+h1 { font-size: var(--ifm-h1-font-size); }
+h2 { font-size: var(--ifm-h2-font-size); margin-top: 2.4rem; }
+h3 { font-size: var(--ifm-h3-font-size); }
+
+p { margin-bottom: 1.1em; }
+
+/* Comfortable max reading width */
+.markdown {
+  max-width: 780px;
+}
+
+/* ─── Code blocks ───────────────────────────────────────────────────────────── */
+.prism-code {
+  font-size: 14.5px !important;
+  line-height: 1.6 !important;
+  border-radius: var(--ifm-pre-border-radius) !important;
+}
+
+/* Inline code */
+code {
+  font-size: 0.87em;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  vertical-align: baseline;
+}
+
+/* ─── Navbar ───────────────────────────────────────────────────────────────── */
+.navbar {
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  box-shadow: none;
+}
+
+.navbar__title {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* ─── Sidebar ──────────────────────────────────────────────────────────────── */
+.menu__link {
+  border-radius: 6px;
+  font-size: 0.92rem;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.menu__link--active {
+  font-weight: 600;
+}
+
+/* ─── Admonitions (tips / notes / warnings) ─────────────────────────────────  */
+.admonition {
+  border-radius: 8px;
+  border-left-width: 4px;
+}
+
+/* ─── Table ──────────────────────────────────────────────────────────────── */
+table {
+  border-radius: 8px;
+  overflow: hidden;
+  display: table;
+  width: 100%;
+}
+
+table th {
+  background: var(--ifm-color-emphasis-200);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+table tr:nth-child(even) td {
+  background: var(--ifm-color-emphasis-200);
+}
+
+/* ─── Hero on landing page ──────────────────────────────────────────────────── */
+.hero--ghostty {
+  background: linear-gradient(135deg, #2a1f1a 0%, #3d2e26 50%, #1a1814 100%);
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+[data-theme="light"] .hero--ghostty {
+  background: linear-gradient(135deg, #faf0e8 0%, #f5e6d3 50%, #faf6f0 100%);
+}
+
+.hero--ghostty .hero__title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  color: #e9b872;
+  margin-bottom: 0.6rem;
+}
+
+[data-theme="light"] .hero--ghostty .hero__title {
+  color: #c65a3b;
+}
+
+.hero--ghostty .hero__subtitle {
+  font-size: 1.2rem;
+  color: #c8b89e;
+  max-width: 560px;
+  margin: 0 auto 2.5rem;
+  line-height: 1.6;
+}
+
+[data-theme="light"] .hero--ghostty .hero__subtitle {
+  color: #6b5b4f;
+}
+
+.hero--ghostty .hero__cta {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border-radius: 8px;
+  background: #e9b872;
+  color: #1a1814;
+  font-weight: 700;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+[data-theme="light"] .hero--ghostty .hero__cta {
+  background: #c65a3b;
+  color: #fffdf9;
+}
+
+.hero--ghostty .hero__cta:hover {
+  background: #f3cc8c;
+  color: #1a1814;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+[data-theme="light"] .hero--ghostty .hero__cta:hover {
+  background: #a94727;
+  color: #fffdf9;
+}
+
+/* Feature cards on landing page */
+.features-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.5rem;
+  padding: 3rem 2rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 10px;
+  padding: 1.6rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.feature-card:hover {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.feature-card__icon {
+  font-size: 1.8rem;
+  margin-bottom: 0.75rem;
+}
+
+.feature-card__title {
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+  color: var(--ifm-color-content);
+}
+
+.feature-card__body {
+  font-size: 0.92rem;
+  color: var(--ifm-color-content-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ─── Smooth theme transition ───────────────────────────────────────────────── */
+html {
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
