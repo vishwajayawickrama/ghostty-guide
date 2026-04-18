@@ -1,6 +1,16 @@
 // @ts-check
 import { themes as prismThemes } from "prism-react-renderer";
 
+const repository = process.env.GITHUB_REPOSITORY?.split("/") ?? [];
+const repositoryOwner = repository[0];
+const repositoryName = repository[1];
+const isGitHubActions = process.env.GITHUB_ACTIONS === "true";
+const url =
+  isGitHubActions && repositoryOwner
+    ? `https://${repositoryOwner}.github.io`
+    : "http://localhost";
+const baseUrl = process.env.BASE_URL ?? (isGitHubActions && repositoryName ? `/${repositoryName}/` : "/");
+
 /** @type {import('@docusaurus/types').Config} */
 const config = {
   title: "Ghostty Guide",
@@ -9,8 +19,8 @@ const config = {
 
   future: { v4: true },
 
-  url: "http://localhost",
-  baseUrl: "/",
+  url,
+  baseUrl,
 
   onBrokenLinks: "throw",
   markdown: {
