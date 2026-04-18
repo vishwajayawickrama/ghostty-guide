@@ -5,7 +5,7 @@ import { themes as prismThemes } from "prism-react-renderer";
 const config = {
   title: "Ghostty Guide",
   tagline: "A beginner → intermediate guide to the fastest terminal on macOS",
-  favicon: "img/favicon.ico",
+  favicon: "img/favicon.svg",
 
   future: { v4: true },
 

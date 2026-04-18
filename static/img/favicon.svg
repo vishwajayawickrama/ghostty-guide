@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">Ghostty Guide favicon</title>
+  <desc id="desc">A rounded terminal tile with a ghost and prompt glyph.</desc>
+  <defs>
+    <linearGradient id="bg-dark" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a1f1a" />
+      <stop offset="1" stop-color="#1a1814" />
+    </linearGradient>
+    <linearGradient id="bg-light" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff8ef" />
+      <stop offset="1" stop-color="#f4e7d5" />
+    </linearGradient>
+    <linearGradient id="accent-dark" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#e9b872" />
+      <stop offset="1" stop-color="#c65a3b" />
+    </linearGradient>
+    <linearGradient id="accent-light" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a1f1a" />
+      <stop offset="1" stop-color="#c65a3b" />
+    </linearGradient>
+    <style>
+      :root { color-scheme: light dark; }
+      .light { display: block; }
+      .dark { display: none; }
+      @media (prefers-color-scheme: dark) {
+        .light { display: none; }
+        .dark { display: block; }
+      }
+    </style>
+  </defs>
+  <g class="dark">
+    <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg-dark)" />
+    <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="15.25" fill="none" stroke="#f3cc8c" stroke-opacity="0.18" />
+    <path d="M18 20.5c0-2.5 2-4.5 4.5-4.5h19c2.5 0 4.5 2 4.5 4.5v23.2c0 1.4-.9 2.6-2.2 3.1-.9.3-1.9.2-2.7-.2l-1.3-.7-2 .9c-1 .5-2.2.5-3.2 0l-2-.9-2 .9c-1 .5-2.2.5-3.2 0l-2-.9-1.3.7c-.8.4-1.8.5-2.7.2-1.3-.5-2.2-1.7-2.2-3.1V20.5Z" fill="url(#accent-dark)" />
+    <path d="M23 25.5c0-.9.7-1.6 1.6-1.6h14.8c.9 0 1.6.7 1.6 1.6v12.8c0 .9-.7 1.6-1.6 1.6H24.6c-.9 0-1.6-.7-1.6-1.6V25.5Z" fill="#1a1814" opacity="0.95" />
+    <path d="M19.7 28.5h9.2l-3.4 3.4 3.4 3.4h-9.2l3.4-3.4-3.4-3.4Z" fill="#faf6f0" opacity="0.95" />
+    <rect x="33.5" y="35.8" width="7.2" height="1.9" rx="0.95" fill="#faf6f0" opacity="0.95" />
+    <circle cx="29.2" cy="23.7" r="1.2" fill="#faf6f0" opacity="0.96" />
+    <circle cx="35.2" cy="23.7" r="1.2" fill="#faf6f0" opacity="0.96" />
+  </g>
+  <g class="light">
+    <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#bg-light)" />
+    <rect x="4.75" y="4.75" width="54.5" height="54.5" rx="15.25" fill="none" stroke="#c65a3b" stroke-opacity="0.22" />
+    <path d="M18 20.5c0-2.5 2-4.5 4.5-4.5h19c2.5 0 4.5 2 4.5 4.5v23.2c0 1.4-.9 2.6-2.2 3.1-.9.3-1.9.2-2.7-.2l-1.3-.7-2 .9c-1 .5-2.2.5-3.2 0l-2-.9-2 .9c-1 .5-2.2.5-3.2 0l-2-.9-1.3.7c-.8.4-1.8.5-2.7.2-1.3-.5-2.2-1.7-2.2-3.1V20.5Z" fill="url(#accent-light)" />
+    <path d="M23 25.5c0-.9.7-1.6 1.6-1.6h14.8c.9 0 1.6.7 1.6 1.6v12.8c0 .9-.7 1.6-1.6 1.6H24.6c-.9 0-1.6-.7-1.6-1.6V25.5Z" fill="#faf6f0" opacity="0.98" />
+    <path d="M19.7 28.5h9.2l-3.4 3.4 3.4 3.4h-9.2l3.4-3.4-3.4-3.4Z" fill="#2a1f1a" opacity="0.95" />
+    <rect x="33.5" y="35.8" width="7.2" height="1.9" rx="0.95" fill="#2a1f1a" opacity="0.95" />
+    <circle cx="29.2" cy="23.7" r="1.2" fill="#2a1f1a" opacity="0.96" />
+    <circle cx="35.2" cy="23.7" r="1.2" fill="#2a1f1a" opacity="0.96" />
+  </g>
+</svg>
